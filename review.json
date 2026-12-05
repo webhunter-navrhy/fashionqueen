@@ -1,16 +1,19 @@
 {
   "znamka": 5,
   "slabiny": [
-    "Hero a Kategórie (PC): vypadá to jako generická tmavá šablona. Fashion Queen je e-shop, ale web neukazuje ani jeden produkt nebo cenu a fotky jsou malé. Úvod je potřeba postavit na obrazu: velká fotka nebo banner přes celou šířku s aktuální kolekcí. Pod něj patří pás dlaždic Najnovšie produkty / Akciové produkty (obě sekce na současném webu jsou) s reálnými fotkami a odkazy do e-shopu. Pozadí nemá být černé, ale světlé, s vínovým #4c1932 a růžovým #b94c6d z loga jako akcenty.",
-    "Karty v sekci Kategórie (PC i mobil): fotky neodpovídají kategoriím. U Detského oblečenia je dospělá žena v modrém overalu, u Bižutérie celá postava v šatech bez šperků, u Módnych doplnkov kabát bez kabelky. Pro každou kategorii je potřeba vzít z fashionqueen.sk produktovou fotku dané kategorie (dětské oblečení, kabelka, náhrdelník). Karty mají být velké obrazové dlaždice, kde fotka nese kategorii. Teď jsou to malé náhledy vedle hustých tagů.",
-    "O nás a Kontakt (PC): každá sekce má na 1440 px jen dva řádky textu na tmavé ploše, takže je dlouhá a působí prázdně. Formulář má 4 velká tmavá pole bez kontrastu. O nás je potřeba spojit s fotkou (výklad nebo kolekce) a Instagramem, ideálně jako mřížku posledních příspěvků. Kontakt stačí zkrátit na kompaktní pruh: e-mail, telefon, sociální sítě a tlačítko Prejsť do e-shopu. Telefon 0911 448 677 v briefu není (telefony: []), před nasazením je potřeba ověřit zdroj, jinak ho odstranit."
+    "Celý web, hlavně Hero (PC i mobil): pozadí je pořád černé (theme_color #0e0b0d) a úvod tvoří dvě malé fotky v rámečcích vedle textu. Minulá výtka se nezapracovala. Celý web je potřeba převést na světlé pozadí, vínovou #4c1932 a růžovou #b94c6d z loga dát jen jako akcenty a zlaté odkazy nahradit vínovou. Hero postavit jako jeden velký banner přes celou šířku (foto-01 z briefu nebo výklad) a nadpis s tlačítkem Prejsť do e-shopu dát přes fotku nebo hned pod ni.",
+    "Kategórie (PC i mobil): fotky už ke kategoriím sedí (kabelka, náhrdelník, dětské šaty), ale pořád jsou to malé náhledy kolem 90×130 px v tmavé kartě vedle husté změti tagů. Udělat ze čtyř kategorií velké obrazové dlaždice: na PC 4 v řadě nebo 2×2 přes celou šířku, na mobilu 2 v řadě nebo na celou šířku, fotka nese kategorii a pod ní je jen název a odkaz do e-shopu. Tagy (Šaty, Nohavice…) smazat nebo dát jako jeden řádek textu. Kabelka je teď v Kategóriách i v sekci Z nášho e-shopu, do kategorie Módne doplnky vzít jinou produktovou fotku.",
+    "O nás a Kontakt (PC): O nás je pořád jedna malá fotka a dva řádky textu na tmavé ploše, mřížka Instagramu chybí. Za text dát mřížku 4–6 fotek z e-shopu s odkazem na @fashionqueen.sk. Kontakt má dál 4 velká tmavá pole formuláře na půl obrazovky. Podle minulé výtky ho stáhnout na kompaktní pruh: e-mail, Instagram, Facebook a tlačítko Prejsť do e-shopu, formulář smazat nebo zmenšit na světlá pole."
   ],
-  "zavazne": [],
+  "zavazne": [
+    "Kontakt a _data/site.json (PC i mobil): telefon 0911 448 677 je na webu pořád, i když brief má telefony: [] a minulé kolo žádalo ověřit zdroj, jinak ho odstranit. Je to neověřený kontakt, který může být cizí. Odstranit z textu, odkazu tel: i z JSON-LD, dokud se nedoloží zdroj."
+  ],
   "silne": [
-    "Logo klienta je vlevo v hlavičce a růžový akcent tlačítek vychází z barev loga.",
-    "Texty a kategorie jsou ze skutečného webu ve slovenštině a nic není vymyšlené (kromě telefonu, který se musí ověřit).",
-    "Mobil nepřetéká, CTA Prejsť do e-shopu je výrazné a dotykové cíle jsou dost velké."
+    "Logo Fashion Queen je vlevo v hlavičce celé a ostré.",
+    "Fotky v Kategóriách teď obsahově sedí (náhrdelník u Bižutérie, kabelka u Módnych doplnkov, dětské šatičky u Detského oblečenia).",
+    "Přibyla sekce Z nášho e-shopu s reálnými produktovými fotkami a tlačítkem do e-shopu a nejsou v ní vymyšlené ceny.",
+    "Texty jsou slovensky, převzaté z webu a nic nevymýšlejí. Na mobilu nic nepřetéká."
   ],
-  "verdikt": "Návrh je technicky čistý, ale je to řídká tmavá šablona bez konceptu. E-shop s módou bez produktů a s fotkami, které nesedí ke kategoriím, není o třídu lepší než současný web. Doporučuji předělat na světlý obrazový web postavený na produktech a kolekcích, v barvách loga.",
-  "_hash": "a1de9633c637c19147f852876cf9ce92ee621d43"
+  "verdikt": "Opravená je jen část: fotky kategorií a nová produktová sekce. Hlavní výtky (světlé pozadí, hero na celou šířku, velké obrazové dlaždice, kompaktní kontakt) zůstaly a neověřený telefon je na webu dál, takže známka zůstává 5 a web je potřeba předělat do světlého obrazového konceptu.",
+  "_hash": "5cd9cc853250a45fabd10f503d0271b65e6c4a56"
 }

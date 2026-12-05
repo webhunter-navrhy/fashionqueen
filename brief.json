@@ -11,12 +11,15 @@
   "emaily": [
    "info@fashionqueen.sk"
   ],
-  "telefony": [],
+  "telefony": [
+   "0911 448 677"
+  ],
   "adresa": "",
   "socialni_site": [
    "http://www.facebook.com/fashionqueen.sk",
    "https://www.instagram.com/fashionqueen.sk"
-  ]
+  ],
+  "telefon_zdroj": "podpis e-mailu klientky (Mgr. Martina Pružinová), 5. 12. 2026"
  },
  "logo": {
   "soubor": "podklady/logo.png",

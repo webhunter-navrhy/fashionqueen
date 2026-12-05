@@ -1,60 +1,26 @@
 [
  {
   "nazev": "Dámska móda",
-  "popis": "Šaty, nohavice, kabáty, saká, blúzky, svetre, rifle, plavky a ďalšie.",
-  "podkat": [
-   "Šaty",
-   "Nohavice",
-   "Kabáty",
-   "Saká, cardigany",
-   "Svetre",
-   "Blúzky",
-   "Sukne",
-   "Plavky"
-  ],
-  "foto": "vyklad-2.jpg",
-  "alt": "Hnedá kožená bunda a široké čierne nohavice"
+  "foto": "p-saty.png",
+  "alt": "Ružové kvetované šaty",
+  "krat": "Šaty, nohavice, kabáty a ďalšie"
  },
  {
   "nazev": "Módne doplnky",
-  "popis": "Kabelky, peňaženky, ruksaky, opasky, šatky, čiapky a okuliare.",
-  "podkat": [
-   "Kabelky",
-   "Peňaženky",
-   "Ruksaky",
-   "Opasky",
-   "Šatky",
-   "Čiapky, klobúky",
-   "Okuliare"
-  ],
   "foto": "p-kabelka.jpg",
-  "alt": "Modrá kabelka do ruky"
+  "alt": "Modrá kabelka do ruky",
+  "krat": "Kabelky, peňaženky, opasky"
  },
  {
   "nazev": "Bižutéria",
-  "popis": "Náhrdelníky, náramky, náušnice, retiazky, chokre a hodinky.",
-  "podkat": [
-   "Náhrdelníky",
-   "Náramky",
-   "Náušnice",
-   "Retiazky",
-   "Chokre",
-   "Hodinky",
-   "Darčekové taštičky"
-  ],
   "foto": "p-nahrdelnik.png",
-  "alt": "Zlatý viacradový náhrdelník"
+  "alt": "Zlatý viacradový náhrdelník",
+  "krat": "Náhrdelníky, náramky, náušnice"
  },
  {
   "nazev": "Detské oblečenie",
-  "popis": "Bábätká od 0 do 18 mesiacov, dievčatá od 1 do 12 rokov, chlapci a pyžamá.",
-  "podkat": [
-   "Bábätká (0–18 M)",
-   "Dievčatá (1–12 rokov)",
-   "Chlapci",
-   "Pyžamá"
-  ],
   "foto": "p-detske.jpg",
-  "alt": "Rifľové detské šatočky"
+  "alt": "Rifľové detské šatočky",
+  "krat": "Od bábätiek po 12 rokov"
  }
 ]
