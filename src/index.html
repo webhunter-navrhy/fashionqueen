@@ -1,0 +1,57 @@
+{% extends "_base.html" %}
+{% set titulek = 'Fashion Queen – dámske oblečenie a móda' %}
+{% set cesta = '' %}
+{% block obsah %}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="kicker">Dámske oblečenie a móda</p>
+      <h1>Módne novinky, ktoré dovážame z Nemecka, Talianska a Anglicka</h1>
+      <p class="uvod">Šaty, nohavice, kabáty aj doplnky na jednom mieste. Aktuálnu ponuku nájdete v našom e-shope.</p>
+      <p class="akcie"><a class="tlacidlo" href="https://www.fashionqueen.sk" rel="noopener">Prejsť do e-shopu</a> <a class="odkaz" href="#kolekcie">Pozrieť kategórie</a></p>
+    </div>
+    <div class="vyklad" aria-hidden="false">
+      <figure class="v1">{{ img('vyklad-1.jpg', 'Modelka v olivových nohaviciach a hnedom kožených saku', sizes='(min-width: 60rem) 26rem, 70vw') }}</figure>
+      <figure class="v2">{{ img('vyklad-2.jpg', 'Modelka v širokých čiernych nohaviciach a hnedej bunde', sizes='(min-width: 60rem) 18rem, 50vw') }}</figure>
+    </div>
+  </div>
+</section>
+
+<section class="sekce" id="kolekcie">
+  <div class="wrap">
+    <h2>Kategórie</h2>
+    <div class="kolekcie">
+      {% for s in data.sluzby %}
+      <article class="kolekce">
+        <div class="kolekce-foto">{{ img(s.foto, s.alt, sizes='(min-width: 60rem) 24rem, 90vw') }}</div>
+        <div class="kolekce-text">
+          <h3>{{ s.nazev }}</h3>
+          <p>{{ s.popis }}</p>
+          <ul class="stitky" role="list">{% for p in s.podkat %}<li>{{ p }}</li>{% endfor %}</ul>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="mimo">Aktuálne kusy, veľkosti a ceny nájdete v e-shope. <a href="https://www.fashionqueen.sk" rel="noopener">fashionqueen.sk</a></p>
+  </div>
+</section>
+
+<section class="sekce o-nas" id="o-nas">
+  <div class="wrap uzky">
+    <h2>O nás</h2>
+    <p>Fashion Queen je e-shop s dámskou módou. Horúce módne novinky dovážame z Nemecka, Talianska, Anglicka a ďalších krajín. K dámskej móde pridávame doplnky, bižutériu a detské oblečenie.</p>
+    <p>Sledujte nás na <a href="https://www.instagram.com/fashionqueen.sk" rel="noopener">Instagrame</a> a <a href="https://www.facebook.com/fashionqueen.sk" rel="noopener">Facebooku</a>, kde zverejňujeme novinky.</p>
+  </div>
+</section>
+
+<section class="sekce" id="kontakt">
+  <div class="wrap kontakt-grid">
+    <div>
+      <h2>Kontakt</h2>
+      <p>Máte otázku k objednávke alebo k tovaru? Napíšte nám.</p>
+      <p class="kont"><a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a><br><a href="tel:{{ site.kontakt.telefon|replace(' ', '') }}">{{ site.kontakt.telefon }}</a></p>
+    </div>
+    {% include "_formular.html" %}
+  </div>
+</section>
+{% endblock %}

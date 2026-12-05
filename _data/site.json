@@ -1,0 +1,25 @@
+{
+  "slug": "fashionqueen",
+  "nazev": "Fashion Queen",
+  "url": "https://webhunter-navrhy.github.io/fashionqueen/",
+  "base": "/fashionqueen/",
+  "lang": "sk",
+  "popis": "Fashion Queen – dámske oblečenie a móda z Nemecka, Talianska a Anglicka: šaty, nohavice, kabáty, kabelky, bižutéria a detské oblečenie.",
+  "navrh": true,
+  "domena": "",
+  "og_image": "vyklad-1.jpg",
+  "logo": "logo.png",
+  "theme_color": "#0e0b0d",
+  "typ": "Store",
+  "ico": "",
+  "kontakt": {"email": "info@fashionqueen.sk", "telefon": "0911 448 677", "adresa": {"ulice": "", "psc": "", "mesto": "", "zeme": "SK"}},
+  "oteviraci_doba": [],
+  "sameas": ["https://www.facebook.com/fashionqueen.sk", "https://www.instagram.com/fashionqueen.sk"],
+  "cenove_rozpeti": "",
+  "formular": {"endpoint": "", "demo": true, "predmet": "Správa z webu Fashion Queen"},
+  "nav": [
+    {"text": "Kolekcie", "href": "#kolekcie"},
+    {"text": "O nás", "href": "#o-nas"},
+    {"text": "Kontakt", "href": "#kontakt"}
+  ]
+}

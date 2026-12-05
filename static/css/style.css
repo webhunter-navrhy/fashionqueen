@@ -1,0 +1,66 @@
+:root{--bg:#0e0b0d;--bg2:#17121a;--text:#f4eee9;--muted:#b9aeb4;--pink:#ed008c;--gold:#d9b25f;--line:#2e2530}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:1.0625rem/1.65 "Helvetica Neue",Arial,sans-serif}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--gold)}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1.25rem}
+.uzky{max-width:42rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;color:#000;padding:.5rem;z-index:9}
+.hlavicka{position:sticky;top:0;z-index:5;background:rgba(14,11,13,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hlavicka .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4.25rem}
+.logo{display:flex;align-items:center}
+.logo img{height:3rem;width:auto}
+.hlavicka nav{display:flex;gap:1.5rem}
+.hlavicka nav a{color:var(--text);text-decoration:none;font-size:.95rem;letter-spacing:.04em;text-transform:uppercase}
+.hlavicka nav a:hover{color:var(--pink)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.15;margin:0 0 1rem}
+h1{font-size:clamp(2rem,4.6vw,3.4rem)}
+h2{font-size:clamp(1.7rem,3vw,2.3rem)}
+h2::after{content:"";display:block;width:3.5rem;height:3px;background:var(--pink);margin-top:.7rem}
+.hero{padding:3rem 0 4rem;background:radial-gradient(60rem 30rem at 85% 40%,rgba(237,0,140,.18),transparent 60%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:3rem;align-items:center}
+.kicker{color:var(--pink);text-transform:uppercase;letter-spacing:.18em;font-size:.85rem;margin:0 0 1rem}
+.uvod{color:var(--muted);font-size:1.15rem;max-width:32rem}
+.akcie{display:flex;flex-wrap:wrap;gap:1.25rem;align-items:center;margin-top:2rem}
+.tlacidlo,.formular button{background:var(--pink);color:#fff;border:0;padding:.9rem 1.8rem;font:inherit;font-weight:600;text-decoration:none;cursor:pointer;border-radius:2px}
+.tlacidlo:hover,.formular button:hover{background:#ff2aa5}
+.odkaz{color:var(--text)}
+.vyklad{position:relative;min-height:34rem}
+.vyklad figure{margin:0;position:absolute;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.55);overflow:hidden}
+.vyklad img{width:100%;height:100%;object-fit:cover}
+.v1{width:62%;aspect-ratio:2/3;left:0;top:0}
+.v2{width:52%;aspect-ratio:2/3;right:0;bottom:0;outline:6px solid var(--bg)}
+.sekce{padding:4.5rem 0;border-top:1px solid var(--line)}
+.kolekcie{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem;margin-top:2.5rem}
+.kolekce{display:grid;grid-template-columns:9rem 1fr;gap:1.25rem;background:var(--bg2);border:1px solid var(--line);padding:1rem}
+.kolekce-foto{aspect-ratio:2/3;overflow:hidden}
+.kolekce-foto img{width:100%;height:100%;object-fit:cover}
+.kolekce h3{font-size:1.5rem;margin-bottom:.4rem}
+.kolekce p{margin:0 0 .8rem;color:var(--muted)}
+.stitky{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.4rem}
+.stitky li{font-size:.82rem;border:1px solid var(--line);padding:.15rem .6rem;border-radius:99px;color:var(--text)}
+.mimo{margin-top:2rem;color:var(--muted)}
+.o-nas{background:var(--bg2)}
+.kontakt-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem}
+.kont{font-size:1.15rem}
+.formular{display:grid;gap:1rem}
+.formular label{display:grid;gap:.35rem;color:var(--muted);font-size:.9rem}
+.formular input,.formular textarea{background:var(--bg2);border:1px solid var(--line);color:var(--text);padding:.75rem;font:inherit;border-radius:2px}
+.formular input:focus,.formular textarea:focus{outline:2px solid var(--pink);outline-offset:1px}
+.formular button{justify-self:start}
+.past{position:absolute;left:-999px}
+.formular-stav{margin:0;color:var(--gold)}
+.paticka{border-top:1px solid var(--line);padding:2rem 0;color:var(--muted);font-size:.9rem}
+.paticka .wrap{display:flex;flex-wrap:wrap;gap:1.5rem}.paticka p{margin:0}
+@media(max-width:60rem){
+ .hero-grid,.kontakt-grid{grid-template-columns:1fr}
+ .kolekcie{grid-template-columns:1fr}
+ .vyklad{min-height:30rem;max-width:26rem}
+}
+@media(max-width:34rem){
+ .hlavicka nav{gap:.9rem}.hlavicka nav a{font-size:.78rem}
+ .logo img{height:2.4rem}
+ .kolekce{grid-template-columns:6.5rem 1fr}
+ .vyklad{min-height:26rem}
+}

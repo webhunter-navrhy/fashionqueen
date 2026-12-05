@@ -1,0 +1,139 @@
+{
+ "slug": "fashionqueen",
+ "zdroj_url": "http://www.fashionqueen.sk",
+ "firma": "Fashion Queen",
+ "obor": [
+  "e-shop / obchod"
+ ],
+ "ico": "",
+ "ares": null,
+ "kontakty": {
+  "emaily": [
+   "info@fashionqueen.sk"
+  ],
+  "telefony": [],
+  "adresa": "",
+  "socialni_site": [
+   "http://www.facebook.com/fashionqueen.sk",
+   "https://www.instagram.com/fashionqueen.sk"
+  ]
+ },
+ "logo": {
+  "soubor": "podklady/logo.png",
+  "zdroj": "http://www.fashionqueen.sk/App_Themes/Default/Images/Logo3.png",
+  "rozmery": [
+   580,
+   110
+  ]
+ },
+ "barvy": {
+  "css_promenne": {
+   "primary": "#007bff",
+   "secondary": "#6c757d"
+  },
+  "z_css": [
+   "#007bff",
+   "#28a745",
+   "#dc3545",
+   "#17a2b8",
+   "#ffc107",
+   "#222255"
+  ],
+  "z_loga": [
+   "#99cbfe",
+   "#4c1932",
+   "#b47c47",
+   "#b94c6d"
+  ],
+  "theme_color": null,
+  "doporucene": [
+   "#99cbfe",
+   "#4c1932",
+   "#007bff",
+   "#28a745"
+  ]
+ },
+ "fotky": [
+  {
+   "soubor": "podklady/foto/foto-01.jpg",
+   "url": "http://www.fashionqueen.sk/UploadFiles/Banners/B85-115002910.jpg",
+   "sirka": 500,
+   "vyska": 750,
+   "alt": ""
+  },
+  {
+   "soubor": "podklady/foto/foto-02.jpg",
+   "url": "http://www.fashionqueen.sk/UploadFiles/Banners/B92-115002910.jpg",
+   "sirka": 500,
+   "vyska": 750,
+   "alt": ""
+  },
+  {
+   "soubor": "podklady/foto/foto-03.jpg",
+   "url": "http://www.fashionqueen.sk/UploadFiles/Banners/B14-115002910.jpg",
+   "sirka": 500,
+   "vyska": 751,
+   "alt": ""
+  }
+ ],
+ "fakta": [
+  {
+   "typ": "h2",
+   "text": "Kategórie",
+   "zdroj": "http://www.fashionqueen.sk/"
+  },
+  {
+   "typ": "h2",
+   "text": "Akciové produkty",
+   "zdroj": "http://www.fashionqueen.sk/"
+  },
+  {
+   "typ": "h2",
+   "text": "Najnovšie produkty",
+   "zdroj": "http://www.fashionqueen.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Dámska móda NEBBIA Legíny Šortky Tepláky Tričká, topy Mikiny Blúzky Kabáty Legíny Mikiny, cardigany Nohavice Dlhé nohavice Krátke, 3/4 nohavice Tepláky Overaly Plavky Rifle Saká, cardigany Šaty Šaty dlhé Svetre, cardigany Sukne Súpravy Topy Tričká, tuniky Dlhý, 3/4 rukáv Vesty Vetrovky, kožáky Vianočná edícia Nadkolienky Ponožky",
+   "zdroj": "http://www.fashionqueen.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Nohavice Dlhé nohavice Krátke, 3/4 nohavice Tepláky",
+   "zdroj": "http://www.fashionqueen.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Módne doplnky Čiapky, klobúky Kabelky Do ruky, cez plece Listové, spoločenské Peňaženky Ruksaky Obal na cigarety Opasky Rôzne Šatky Okuliare",
+   "zdroj": "http://www.fashionqueen.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Kabelky Do ruky, cez plece Listové, spoločenské Peňaženky Ruksaky Obal na cigarety",
+   "zdroj": "http://www.fashionqueen.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Bižutéria Darčekové taštičky + doplnky Náhrdelníky Náramky Náušnice Retiazky Súpravy Chokre Hodinky",
+   "zdroj": "http://www.fashionqueen.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Detské oblečenie Bábätká (0-18 M) Dievčatá (1-12 rokov) Chlapci Pyžamá",
+   "zdroj": "http://www.fashionqueen.sk/"
+  },
+  {
+   "typ": "odstavec",
+   "text": "Vaše súkromie je pre nás dôležité, preto vás chceme informovať o našich aktualizovaných Zásadách ochrany osobných údajov. Zásady ochrany osobných údajov nájdete TU.",
+   "zdroj": "http://www.fashionqueen.sk/"
+  }
+ ],
+ "chybi": [
+  "telefon (do webu, ne do mailů)",
+  "IČO",
+  "fotky firmy/provozu/produktů (nalezeno 3, potřeba aspoň 6)",
+  "adresa / provozovna",
+  "potvrzení služeb a ceníku (nic nevymýšlet)"
+ ],
+ "popis_webu": "FashionQueen.sk - Dámske oblečenie a móda. Horúce módne novinky dámskeho oblečenia, ktoré dovážame z Nemecka, Talianska, Anglicka a z ďalších krajín..."
+}
