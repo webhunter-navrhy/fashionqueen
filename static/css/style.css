@@ -5,14 +5,14 @@ body{margin:0;background:var(--bg);color:var(--text);font:1.0625rem/1.65 "Helvet
 img{max-width:100%;height:auto;display:block}
 a{color:var(--gold)}
 .wrap{max-width:72rem;margin:0 auto;padding:0 1.25rem}
-.uzky{max-width:42rem}
+.o-nas p{max-width:42rem}
 .skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;color:#000;padding:.5rem;z-index:9}
 .hlavicka{position:sticky;top:0;z-index:5;background:rgba(14,11,13,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .hlavicka .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4.25rem}
 .logo{display:flex;align-items:center}
 .logo img{height:3rem;width:auto}
 .hlavicka nav{display:flex;gap:1.5rem}
-.hlavicka nav a{color:var(--text);text-decoration:none;font-size:.95rem;letter-spacing:.04em;text-transform:uppercase}
+.hlavicka nav a{white-space:nowrap;padding:.6rem 0;color:var(--text);text-decoration:none;font-size:.95rem;letter-spacing:.04em;text-transform:uppercase}
 .hlavicka nav a:hover{color:var(--pink)}
 h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.15;margin:0 0 1rem}
 h1{font-size:clamp(2rem,4.6vw,3.4rem)}
@@ -60,7 +60,7 @@ h2::after{content:"";display:block;width:3.5rem;height:3px;background:var(--pink
 }
 @media(max-width:34rem){
  .hlavicka nav{gap:.9rem}.hlavicka nav a{font-size:.78rem}
- .logo img{height:2.4rem}
+ .logo img{height:2.1rem}
  .kolekce{grid-template-columns:6.5rem 1fr}
  .vyklad{min-height:26rem}
 }

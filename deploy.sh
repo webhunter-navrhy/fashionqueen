@@ -44,7 +44,7 @@ SHA="$(cat "$TMP.sha" 2>/dev/null || true)"; rm -rf "$TMP" "$TMP.sha"
 
 echo "== Pages zapnuté?"
 if ! gh api "repos/$REPO/pages" >/dev/null 2>&1; then
-  gh api "repos/$REPO/pages" -X POST -f "source[branch]=gh-pages" -f "source[path]=/" >/dev/null
+  gh api "repos/$REPO/pages" -X POST -f "source[branch]=gh-pages" -f "source[path]=/" >/dev/null || true
   echo "Pages zapnuty (gh-pages)"
 fi
 
