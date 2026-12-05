@@ -33,7 +33,7 @@ h2::after{content:"";display:block;width:3.5rem;height:3px;background:var(--pink
 .v2{width:52%;aspect-ratio:2/3;right:0;bottom:0;outline:6px solid var(--bg)}
 .sekce{padding:4.5rem 0;border-top:1px solid var(--line)}
 .kolekcie{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem;margin-top:2.5rem}
-.kolekce{display:grid;grid-template-columns:9rem 1fr;gap:1.25rem;background:var(--bg2);border:1px solid var(--line);padding:1rem}
+.kolekce{display:grid;grid-template-columns:11rem 1fr;gap:1.25rem;background:var(--bg2);border:1px solid var(--line);padding:1rem}
 .kolekce-foto{aspect-ratio:2/3;overflow:hidden}
 .kolekce-foto img{width:100%;height:100%;object-fit:cover}
 .kolekce h3{font-size:1.5rem;margin-bottom:.4rem}
@@ -64,3 +64,14 @@ h2::after{content:"";display:block;width:3.5rem;height:3px;background:var(--pink
  .kolekce{grid-template-columns:6.5rem 1fr}
  .vyklad{min-height:26rem}
 }
+
+.pas{background:var(--bg2)}
+.pas-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;margin-top:2rem}
+.pas-grid a{color:var(--text);text-decoration:none}
+.pas-grid figure{margin:0;background:#fff;border:1px solid var(--line)}
+.pas-grid img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.pas-grid figcaption{background:var(--bg);padding:.6rem .8rem;font-size:.95rem}
+.pas-grid a:hover figcaption{color:var(--pink)}
+.onas-grid{display:grid;grid-template-columns:20rem 1fr;gap:3rem;align-items:center}
+.onas-foto{margin:0}.onas-foto img{width:100%;aspect-ratio:2/3;object-fit:cover;border:1px solid var(--line)}
+@media(max-width:60rem){.pas-grid{grid-template-columns:repeat(2,1fr)}.onas-grid{grid-template-columns:1fr}.onas-foto{max-width:20rem}}
