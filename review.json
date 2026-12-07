@@ -1,19 +1,18 @@
 {
-  "znamka": 5,
+  "znamka": 7,
   "slabiny": [
-    "Celý web, hlavně Hero (PC i mobil): pozadí je pořád černé (theme_color #0e0b0d) a úvod tvoří dvě malé fotky v rámečcích vedle textu. Minulá výtka se nezapracovala. Celý web je potřeba převést na světlé pozadí, vínovou #4c1932 a růžovou #b94c6d z loga dát jen jako akcenty a zlaté odkazy nahradit vínovou. Hero postavit jako jeden velký banner přes celou šířku (foto-01 z briefu nebo výklad) a nadpis s tlačítkem Prejsť do e-shopu dát přes fotku nebo hned pod ni.",
-    "Kategórie (PC i mobil): fotky už ke kategoriím sedí (kabelka, náhrdelník, dětské šaty), ale pořád jsou to malé náhledy kolem 90×130 px v tmavé kartě vedle husté změti tagů. Udělat ze čtyř kategorií velké obrazové dlaždice: na PC 4 v řadě nebo 2×2 přes celou šířku, na mobilu 2 v řadě nebo na celou šířku, fotka nese kategorii a pod ní je jen název a odkaz do e-shopu. Tagy (Šaty, Nohavice…) smazat nebo dát jako jeden řádek textu. Kabelka je teď v Kategóriách i v sekci Z nášho e-shopu, do kategorie Módne doplnky vzít jinou produktovou fotku.",
-    "O nás a Kontakt (PC): O nás je pořád jedna malá fotka a dva řádky textu na tmavé ploše, mřížka Instagramu chybí. Za text dát mřížku 4–6 fotek z e-shopu s odkazem na @fashionqueen.sk. Kontakt má dál 4 velká tmavá pole formuláře na půl obrazovky. Podle minulé výtky ho stáhnout na kompaktní pruh: e-mail, Instagram, Facebook a tlačítko Prejsť do e-shopu, formulář smazat nebo zmenšit na světlá pole."
+    "Kategórie a O nás (mobil 390 px): QA hlásí 8 fotek roztažených 1,52× (p-saty-220.webp, p-kabelka-220.webp, p-nahrdelnik-220.webp, p-detske-220.webp, p-saty2-220.webp, nativně 220 px, vykresleno 334–338 px). Produktové fotky na mobilu tak působí měkce. Do srcset doplnit varianty 440w a 660w a nastavit sizes='(max-width: 600px) 50vw, 25vw', aby se na mobilu načetla aspoň 2× větší verze.",
+    "Kontakt (mobil): e-mail, telefon, Instagram a Facebook jsou podtržené odkazy v textu, které se lámou nahodile (Instagram vedle telefonu, Facebook sám na dalším řádku). Dotykové cíle mají pod 40 px. Udělat z nich svislý seznam, každý řádek aspoň 44 px vysoký, s malým popiskem (E-mail / Telefón / Instagram / Facebook). Stejně zvětšit odkazy v hlavičce (KOLEKCIE, O NÁS, KONTAKT mají 40 px, skip link 28 px) na aspoň 44 px.",
+    "Hero (PC 1440): banner složený ze tří oříznutých fotek, přes které leží bílá karta. Karta zakrývá prostřední modelku od pasu dolů a švy mezi fotkami jsou vidět. Kartu posunout doleva na plochu, kde nikdo nestojí, nebo ji zmenšit a dát k dolnímu okraji. Případně nechat jednu fotku foto-01 na celou šířku s ořezem object-position nahoře, jak žádalo minulé kolo."
   ],
-  "zavazne": [
-    "Kontakt a _data/site.json (PC i mobil): telefon 0911 448 677 je na webu pořád, i když brief má telefony: [] a minulé kolo žádalo ověřit zdroj, jinak ho odstranit. Je to neověřený kontakt, který může být cizí. Odstranit z textu, odkazu tel: i z JSON-LD, dokud se nedoloží zdroj."
-  ],
+  "zavazne": [],
   "silne": [
-    "Logo Fashion Queen je vlevo v hlavičce celé a ostré.",
-    "Fotky v Kategóriách teď obsahově sedí (náhrdelník u Bižutérie, kabelka u Módnych doplnkov, dětské šatičky u Detského oblečenia).",
-    "Přibyla sekce Z nášho e-shopu s reálnými produktovými fotkami a tlačítkem do e-shopu a nejsou v ní vymyšlené ceny.",
-    "Texty jsou slovensky, převzaté z webu a nic nevymýšlejí. Na mobilu nic nepřetéká."
+    "Všechny tři výtky z minulého kola jsou opravené. Web je světlý, vínová #4c1932 je na CTA a linkách pod nadpisy a zlatá zmizela.",
+    "Hero je velký obrazový banner přes celou šířku s jasným nadpisem a jedním tlačítkem Prejsť do e-shopu, na mobilu je text hned pod fotkou.",
+    "Kategórie jsou čtyři obrazové dlaždice (PC 4 v řadě, mobil 2×2) s názvem a krátkým popisem a hustá změť tagů zmizela. Kabelka se už neopakuje.",
+    "O nás má krátký pravdivý text z briefu, mřížku 4 produktových fotek a odkaz na @fashionqueen.sk. Kontakt je kompaktní pruh s tlačítkem do e-shopu, formulář je pryč.",
+    "Logo klienta je vlevo v hlavičce, nic není vymyšlené a nic nepřetéká na žádné ze 6 šířek."
   ],
-  "verdikt": "Opravená je jen část: fotky kategorií a nová produktová sekce. Hlavní výtky (světlé pozadí, hero na celou šířku, velké obrazové dlaždice, kompaktní kontakt) zůstaly a neověřený telefon je na webu dál, takže známka zůstává 5 a web je potřeba předělat do světlého obrazového konceptu.",
-  "_hash": "5cd9cc853250a45fabd10f503d0271b65e6c4a56"
+  "verdikt": "Velký posun: web je teď světlý a klidný, je na něm vidět brand Fashion Queen a celý stojí na fotkách produktů. K odeslání chybí ostré fotky na mobilu (roztažení 1,52×), větší dotykové cíle v kontaktu a hlavičce a čistší kompozice hero na PC.",
+  "_hash": "37cf5c0e63a2c113b5bb7b75640bcc1c3d8d60d1"
 }

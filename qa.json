@@ -1,0 +1,70 @@
+{
+  "url": "https://webhunter-navrhy.github.io/fashionqueen/",
+  "ok": true,
+  "chyby": [],
+  "varovani": [
+    "Roztažené fotky >1,3× (mobil, 8): img/p-saty-220.webp nat 220 px, vykresleno 334 px (1.52×); img/p-kabelka-220.webp nat 220 px, vykresleno 334 px (1.52×); img/p-nahrdelnik-220.webp nat 220 px, vykresleno 334 px (1.52×); img/p-detske-220.webp nat 220 px, vykresleno 334 px (1.52×); img/p-saty2-220.webp nat 220 px, vykresleno 338 px (1.54×)",
+    "Dotykové cíle <40 px na mobilu: 11× (např. a.skip \"Preskočiť na obsah\" 146×28; a.logo \"\" 140×34; a \"Kolekcie\" 65×40; a \"O nás\" 41×40)"
+  ],
+  "metriky": {
+    "sirky": {
+      "1440": {
+        "scrollWidth": 1440,
+        "pocet_pretekajicich": 0
+      },
+      "1280": {
+        "scrollWidth": 1280,
+        "pocet_pretekajicich": 0
+      },
+      "1024": {
+        "scrollWidth": 1024,
+        "pocet_pretekajicich": 0
+      },
+      "820": {
+        "scrollWidth": 820,
+        "pocet_pretekajicich": 0
+      },
+      "390": {
+        "scrollWidth": 390,
+        "pocet_pretekajicich": 0
+      },
+      "360": {
+        "scrollWidth": 360,
+        "pocet_pretekajicich": 0
+      }
+    },
+    "preneseno_PC_MB": 0.32,
+    "nejvetsi_obrazek_PC": {
+      "kB": 91,
+      "url": "https://webhunter-navrhy.github.io/fashionqueen/logo.png"
+    },
+    "snimku_PC": 2,
+    "preneseno_mobil_MB": 0.29,
+    "nejvetsi_obrazek_mobil": {
+      "kB": 91,
+      "url": "https://webhunter-navrhy.github.io/fashionqueen/logo.png"
+    },
+    "snimku_mobil": 3,
+    "seo": {
+      "title": "Fashion Queen – dámske oblečenie a móda",
+      "description": "Fashion Queen – dámske oblečenie a móda z Nemecka, Talianska a Anglicka: šaty, nohavice, kabáty, kab",
+      "lang": "sk",
+      "h1": 1,
+      "jsonld": [
+        true
+      ],
+      "robots": "noindex, nofollow",
+      "og_image": "https://webhunter-navrhy.github.io/fashionqueen/og.jpg",
+      "bez_v": [],
+      "canonical": true,
+      "viewport": true
+    },
+    "maly_dotykovy_cil": 11,
+    "font_nadpis": "Georgia",
+    "font_text": "Helvetica Neue",
+    "podstranky": {
+      "stranek": 1,
+      "obrazku": 12
+    }
+  }
+}
