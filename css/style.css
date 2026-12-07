@@ -1,0 +1,70 @@
+:root{--bg:#fff;--bg2:#faf4f6;--text:#2b1a23;--muted:#6d5a64;--wine:#4c1932;--rose:#b94c6d;--line:#eadde2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:1.0625rem/1.65 "Helvetica Neue",Arial,sans-serif}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--wine)}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1.25rem}
+.skip{position:absolute;left:-999px;min-height:2.75rem}.skip:focus{left:1rem;top:1rem;background:#fff;color:#000;padding:.5rem;z-index:9}
+.hlavicka{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hlavicka .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4.25rem}
+.logo{display:flex;align-items:center}
+.logo img{height:3rem;width:auto}
+.hlavicka nav{display:flex;gap:1.5rem}
+.hlavicka nav a{white-space:nowrap;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .25rem;color:var(--wine);text-decoration:none;font-size:.95rem;letter-spacing:.04em;text-transform:uppercase}
+.hlavicka nav a:hover{color:var(--rose)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.15;margin:0 0 1rem;color:var(--wine)}
+h1{font-size:clamp(1.8rem,3.6vw,2.8rem)}
+h2{font-size:clamp(1.7rem,3vw,2.3rem)}
+h2::after{content:"";display:block;width:3.5rem;height:3px;background:var(--rose);margin-top:.7rem}
+.hero{position:relative}
+.hero-foto{display:grid;grid-template-columns:repeat(3,1fr);height:min(72vh,36rem)}
+.hero-foto figure{margin:0;overflow:hidden}
+.hero-foto img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.hero-karta{position:relative;margin:-3.5rem auto 0;width:min(40rem,calc(100% - 2.5rem));background:rgba(255,255,255,.95);padding:1.75rem 2rem;text-align:center;box-shadow:0 12px 40px rgba(76,25,50,.25)}
+.hero-karta h1{margin-bottom:.6rem}
+.kicker{color:var(--rose);text-transform:uppercase;letter-spacing:.18em;font-size:.8rem;margin:0 0 .6rem}
+.uvod{color:var(--muted);margin:0 0 1.25rem}
+.akcie{margin:0}
+.tlacidlo,.formular button{display:inline-block;background:var(--wine);color:#fff;border:0;padding:.85rem 1.8rem;font:inherit;font-weight:600;text-decoration:none;cursor:pointer;border-radius:2px}
+.tlacidlo:hover{background:var(--rose)}
+.sekce{padding:4rem 0}
+.svetla{background:var(--bg2)}
+.dlazdice{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.dlazdice-k{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;text-decoration:none;color:#fff;background:#f3eaee}
+.dlazdice-k img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.dlazdice-k:hover img{transform:scale(1.05)}
+.dl-text{position:absolute;left:0;right:0;bottom:0;padding:2.5rem 1rem 1rem;background:linear-gradient(transparent,rgba(76,25,50,.88));display:grid;gap:.15rem}
+.dl-text strong{font-family:Georgia,serif;font-weight:400;font-size:1.3rem}
+.dl-text small{font-size:.85rem;opacity:.9}
+.onas-text p{max-width:42rem}
+.ig{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;margin-top:2rem}
+.ig figure{margin:0;aspect-ratio:3/4;overflow:hidden}
+.ig img{width:100%;height:100%;object-fit:cover}
+.ig-odkaz{margin:1.25rem 0 0}
+.kontakt{border-top:1px solid var(--line);padding:3rem 0}
+.kontakt-pas{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2.5rem}
+.kontakt-pas h2{margin:0}.kontakt-pas h2::after{display:none}
+.kont{display:flex;flex-wrap:wrap;gap:.25rem 1.75rem;margin:0;flex:1}
+.kont a{display:inline-flex;align-items:center;min-height:2.75rem;text-decoration:none;font-weight:600}
+.kont a small{font-weight:400;color:var(--muted);margin-right:.5rem;font-size:.8rem;text-transform:uppercase;letter-spacing:.08em}
+.paticka{border-top:1px solid var(--line);padding:1.5rem 0;color:var(--muted);font-size:.9rem}
+.paticka .wrap{display:flex;flex-wrap:wrap;gap:1.5rem}.paticka p{margin:0}
+@media(max-width:60rem){
+ .dlazdice{grid-template-columns:repeat(2,1fr)}
+ .ig{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:40rem){
+ .hlavicka nav{gap:.9rem}.hlavicka nav a{font-size:.78rem}
+ .logo img{height:2.1rem}
+ .hero-foto{height:22rem}
+ .hero-foto figure:nth-child(3){display:none}
+ .hero-foto{grid-template-columns:repeat(2,1fr)}
+ .hero-karta{margin:0;width:auto;box-shadow:none;background:var(--bg2);padding:1.5rem 1.25rem}
+ .kont{flex-direction:column;flex-basis:100%}
+ .kont a{border-bottom:1px solid var(--line);min-height:2.9rem}
+ .sekce{padding:3rem 0}
+}
+
+.paticka a{display:inline-flex;align-items:center;min-height:2.75rem}
+.logo{min-height:2.75rem}
