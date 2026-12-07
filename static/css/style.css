@@ -65,3 +65,6 @@ h2::after{content:"";display:block;width:3.5rem;height:3px;background:var(--rose
  .kont a{border-bottom:1px solid var(--line);min-height:2.9rem}
  .sekce{padding:3rem 0}
 }
+
+.paticka a{display:inline-flex;align-items:center;min-height:2.75rem}
+.logo{min-height:2.75rem}
